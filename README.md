@@ -17,7 +17,7 @@ Check out [my portfolio here](https://bumjinjoo.com), or take a look around and 
 
 
 * As a student, I was a Undergrad TA for 3 years with Brown's CS1470 / 2470 (Graduate) Deep Learning and CS1430 Computer Vision courses 
-  * As a TA, I've developed assignments about Backpropagation (check out autodiff below!), Autoencoders, and ViTs 
+  * As a TA, I've developed assignments about Backpropagation (shoot me an email if you want to take a look!), Autoencoders, and ViTs 
   * I've also workshopped new course content with Transformers and foundation models like CLIP
 
 * I also did applied Deep Learning research with the Singh Lab @ Brown
